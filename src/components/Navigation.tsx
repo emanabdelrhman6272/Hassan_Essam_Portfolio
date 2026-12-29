@@ -130,7 +130,7 @@ const Navigation = () => {
                 asChild
               >
                 <a
-                  href={`${import.meta.env.BASE_URL}Hassan-CV.pdf`}
+                  href={`${import.meta.env.BASE_URL}Hassan_CV.pdf`}
                   target="_blank"
                   rel="noopener noreferrer"
                   download="Hassan-Essam-CV.pdf"
@@ -223,7 +223,7 @@ const Navigation = () => {
 
               <div className="pt-2 border-t border-border flex flex-col gap-2">
                 <a
-                  href={`${import.meta.env.BASE_URL}Hassan-CV.pdf`}
+                  href={`${import.meta.env.BASE_URL}Hassan_CV.pdf`}
                   target="_blank"
                   rel="noopener noreferrer"
                   download="Hassan-Essam-CV.pdf"
