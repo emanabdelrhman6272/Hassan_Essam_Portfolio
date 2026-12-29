@@ -106,7 +106,7 @@ const Hero = () => {
               asChild
             >
               <a
-                href="/Hassan-CV.pdf"
+                href={`${import.meta.env.BASE_URL}Hassan-CV.pdf`}
                 target="_blank"
                 rel="noopener noreferrer"
                 download="Hassan-Essam-CV.pdf"
