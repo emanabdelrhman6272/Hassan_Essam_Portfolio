@@ -9,6 +9,7 @@ export default defineConfig({
     port: 8080,
   },
   plugins: [react()],
+  base: "/Hassan_Essam_Portfolio/",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
