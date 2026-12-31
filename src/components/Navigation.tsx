@@ -285,7 +285,7 @@ const Navigation = () => {
               </label>
               <Input
                 type="email"
-                placeholder="h.elazhary50@gmail.com"
+                placeholder="your.email@example.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
